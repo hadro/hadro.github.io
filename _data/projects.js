@@ -3,6 +3,14 @@
 // `image` is optional and lives in content/img/projects/, referenced relative to content/projects.njk.
 export default [
 	{
+		title: "Revolution Crossroads Entity Explorer",
+		url: "https://revolutioncrossroads-revxroads-explorer.static.hf.space/?theme=si",
+		year: "2026",
+		image: "./img/projects/revolution-crossroads.png",
+		alt: "The explorer’s opening screen with counts of names, pension files, newspaper issues, and Smithsonian records, above a typescript pension file page with “war of 1812-14” highlighted in the extracted text",
+		description: "Nearly 110,000 people, places, organizations, events, and ships named in early American newspapers from the Library of Congress, Revolutionary War pension files from the National Archives, and Smithsonian collection records, extracted by a language model. Search and filter the names, see how often each one turns up in each source, and follow any mention back to the page image it came from. An experimental research prototype for the Revolution Crossroads project.",
+	},
+	{
 		title: "Flipbook",
 		url: "https://hadro.github.io/flipbook/",
 		year: "2026",
