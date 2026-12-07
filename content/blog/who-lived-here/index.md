@@ -117,7 +117,7 @@ You'll also notice that in the cases where you see those ditto marks, our data n
 
 ## Next steps
 
-This is just the beginning: these data interfaces were created at the very end of a longer process of extracting and refining the data from 149 city directories. There are so many rich stories to be told and amazing ways to present this data, these prototypes are not yet even scratching the surface – they're meant as temptations in a sense, to pique the interest of people more talented than me, and see what sparks light in their minds, and what ways they want to see the world interact with data like this.
+This is just the beginning: this data interface was created at the very end of a longer process of extracting and refining the data from 149 city directories. There are so many rich stories to be told and amazing ways to present this data, this prototype is not yet even scratching the surface – it's meant as temptations in a sense, to pique the interest of people more talented than me, and see what sparks light in their minds, and what ways they want to see the world interact with data like this.
 
 So please build\! Or at least tell us what you'd like to see built. We hope to expand this work in the coming months, and real live input from real live users will be invaluable in terms of helping us chart the next steps on our path.  
 
