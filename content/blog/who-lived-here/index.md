@@ -1,7 +1,7 @@
 ---
 title: "Who Lived Here? How to Explore 14 Million Historical New York City Names and Addresses"
 date: 2026-12-07T00:10:00Z
-description: "A prototype tool, released on Hugging Face, for looking up who lived or worked at a New York City address in 148 city directories from 1786 to 1923, each listing linked to its line on the scanned page."
+description: "A prototype tool for looking up who lived or worked at a New York City address in 148 city directories from 1786 to 1923. Each listing is connected to its line on the scanned page, all of which are hosted on the Internet Archive."
 tags:
   - city directories
   - new york city
