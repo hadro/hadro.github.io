@@ -3,6 +3,15 @@
 // `image` is optional and lives in content/img/projects/, referenced relative to content/projects.njk.
 export default [
 	{
+		title: "NYC Directory Address and Resident Finder",
+		url: "https://huggingface.co/spaces/NYUEngelberg/nyc-directory-address-and-resident-finder",
+		year: "2026",
+		image: "./img/projects/nyc-directory-finder.png",
+		alt: "The Address Finder’s results for 104 E. 26th St., Manhattan, each with its scanned line: Francis Brady, fish, 1863; John H. Cowan, police, 1863 and 1865; Margaret Cowen, widow of David, 1865; and Herman Melville, weigher at the Custom House, 1876",
+		description: "Enter a New York City address and see who lived or worked there in 148 city directories published from 1786 to 1923, about 14 million listings in all. Each listing connects to its line from the digitized source and is linked to its place on the page at the Internet Archive. An optional trace follows each person found to their other addresses over the years. A prototype built with the Engelberg Center on Innovation Law & Policy and hosted on Hugging Face.",
+		post: "/blog/who-lived-here/"
+	},
+	{
 		title: "Revolution Crossroads Entity Explorer",
 		url: "https://revolutioncrossroads-revxroads-explorer.static.hf.space/?theme=si",
 		year: "2026",
