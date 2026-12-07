@@ -64,6 +64,10 @@ body {
 }
 html {
 	overflow-y: scroll;
+	/* Text and the em-based column grow on wide screens: 100% up to ~1780px
+	   wide, ~135% at 2560, capped at 160%. The rem part keeps browser zoom
+	   working; raise the vw to grow faster. */
+	font-size: clamp(1rem, 0.2rem + 0.72vw, 1.6rem);
 }
 body {
 	max-width: 38em;
@@ -143,6 +147,7 @@ blockquote p {
    text column to --breakout-width, centered on it, and starts below any
    sidenote in the right margin. */
 main p:has(> :is(img, picture):only-child, > a:only-child > :is(img, picture), > :is(img, picture) + em),
+main p:has(> :is(img, picture) ~ :is(img, picture)),
 main p:has(> video) {
 	background-color: var(--figure-background);
 	border: 1px solid var(--figure-border);
@@ -154,6 +159,7 @@ main p:has(> video) {
 	clear: right;
 }
 main p:has(> :is(img, picture):only-child, > a:only-child > :is(img, picture), > :is(img, picture) + em) img,
+main p:has(> :is(img, picture) ~ :is(img, picture)) img,
 main p:has(> video) video {
 	display: block;
 	margin: 0 auto;
@@ -165,6 +171,26 @@ main p:has(> video) video {
    right of the text column; shift back half of it to center on the column. */
 main li > p:has(> :is(img, picture):only-child, > a:only-child > :is(img, picture), > :is(img, picture) + em) {
 	margin-left: calc((100% - var(--breakout-width) - 40px) / 2);
+}
+/* Image rows: images on consecutive lines (no blank line between them) sit
+   side by side in one panel and share its width; an *italic* line after
+   them is the caption, below the row. */
+main p:has(> :is(img, picture) ~ :is(img, picture)) {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.75rem;
+}
+main p:has(> :is(img, picture) ~ :is(img, picture)) > :is(img, picture) {
+	flex: 1 1 0;
+	min-width: 0;
+}
+/* Full width so it wraps below the row; the padding keeps lines at 40rem,
+   as the max-width does for single-image captions. */
+main p:has(> :is(img, picture) ~ :is(img, picture)) > em {
+	flex-basis: 100%;
+	max-width: none;
+	padding-inline: max(0px, (100% - 40rem) / 2);
 }
 
 /* Captions: *italic text* on the line after an image or video. The image
